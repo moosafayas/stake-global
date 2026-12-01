@@ -15,7 +15,12 @@ const staticRoutes = [
   "about",
   "open-account",
   "faqs",
-  "important-information",
+  "contact",
+  "platforms/metafix",
+  "legal",
+  "legal/risk-disclosure",
+  "legal/privacy-policy",
+  "legal/terms",
   "_not-found",
 ];
 for (const route of staticRoutes) {

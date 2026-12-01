@@ -4,7 +4,7 @@ import path from "node:path";
 
 const basePath = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.stakeglobal.net"
 ).replace(/\/$/, "");
 const routes = [
   "",
@@ -14,7 +14,11 @@ const routes = [
   "contact",
   "open-account",
   "faqs",
-  "important-information",
+  "platforms/metafix",
+  "legal",
+  "legal/risk-disclosure",
+  "legal/privacy-policy",
+  "legal/terms",
 ];
 for (const route of routes) {
   const html = fs.readFileSync(path.join("out", route, "index.html"), "utf8");
@@ -51,5 +55,5 @@ assert.ok(fs.existsSync("out/404.html"));
 assert.ok(fs.existsSync("out/robots.txt"));
 assert.ok(fs.existsSync("out/sitemap.xml"));
 console.log(
-  "PASS: eight exported routes, deployment paths, local links/assets, metadata, platform names, and 404/robots/sitemap.",
+  "PASS: all exported routes, deployment paths, local links/assets, metadata, platform names, and 404/robots/sitemap.",
 );
